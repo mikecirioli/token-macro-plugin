@@ -89,7 +89,7 @@ public class WorkspaceFileMacro extends WorkspaceDependentMacro {
 
     @Override
     public boolean hasNestedContent() {
-        return true;
+        return false;
     }
 
     private static class WorkspaceFileMasterToSlaveCallable extends MasterToSlaveCallable<String, IOException> {
